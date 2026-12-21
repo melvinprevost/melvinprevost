@@ -1,0 +1,17 @@
+{
+  "login": "melvinprevost",
+  "max": 6,
+  "fallback": ["Halo", "WantThis"],
+  "overrides": {
+    "Halo": {
+      "kind": "App macOS",
+      "description": "Une Dynamic Island pour l'encoche du MacBook : musique et paroles synchronisées, AirPods, batterie, météo et AirDrop. Native, légère et open source.",
+      "tags": ["Swift", "SwiftUI", "macOS 26+"]
+    },
+    "WantThis": {
+      "kind": "Web app",
+      "description": "Wishlist familiale avec réservation secrète : tout le monde voit qu'un cadeau est pris, sauf son destinataire. Protégée côté serveur par le RLS de Postgres.",
+      "tags": ["JavaScript", "Vite", "Supabase", "PWA"]
+    }
+  }
+}

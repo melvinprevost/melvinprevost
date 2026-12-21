@@ -1,0 +1,42 @@
+name: Cartes projets
+
+# Régénère les cartes projets du README à partir des dépôts épinglés du profil.
+on:
+  schedule:
+    - cron: "17 5 * * *"   # chaque jour vers 6 h (heure de Paris)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/projets.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cartes-projets
+  cancel-in-progress: true
+
+jobs:
+  cartes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Générer les cartes
+        run: python3 scripts/projects.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Committer si quelque chose a changé
+        run: |
+          git add README.md assets/projects
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mise à jour des cartes projets"
+          git push
