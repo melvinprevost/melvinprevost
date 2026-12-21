@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Melvin, Chargé de projets &amp; administrateur systèmes et réseaux. Étudiant en MSc Informatique &amp; SI et fondateur de CreaVizione. Je conçois, sécurise et automatise des infrastructures, du serveur au cloud."/>
+  <img src="assets/hero.svg" width="100%" alt="Melvin, Chargé de projets &amp; administrateur systèmes et réseaux. Fondateur de CreaVizione, agence digitale au Havre. Je conçois, sécurise et automatise des infrastructures, du serveur au cloud."/>
 </p>
 
 <p align="center">
