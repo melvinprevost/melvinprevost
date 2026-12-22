@@ -15,8 +15,8 @@
 
 <!-- projets:debut -->
 <p align="center">
-  <a href="https://github.com/melvinprevost/Halo"><img src="assets/projects/halo.svg" width="49%" alt="Halo : Une Dynamic Island pour l'encoche du MacBook : musique et paroles synchronisées, AirPods, batterie, météo et AirDrop. Native, légère et open source."/></a>
   <a href="https://github.com/melvinprevost/WantThis"><img src="assets/projects/wantthis.svg" width="49%" alt="WantThis : Wishlist familiale avec réservation secrète : tout le monde voit qu'un cadeau est pris, sauf son destinataire. Protégée côté serveur par le RLS de Postgres."/></a>
+  <a href="https://github.com/melvinprevost/Halo"><img src="assets/projects/halo.svg" width="49%" alt="Halo : Une Dynamic Island pour l'encoche du MacBook : musique et paroles synchronisées, AirPods, batterie, météo et AirDrop. Native, légère et open source."/></a>
 </p>
 <!-- projets:fin -->
 
